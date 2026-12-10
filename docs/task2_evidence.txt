@@ -1,0 +1,16 @@
+Task 2 evidence
+api-1  | INFO:     127.0.0.1:34672 - "GET /health HTTP/1.1" 200 OK
+api-1  | {"request_id": "a74d8c7d", "user_id": null, "tenant_id": null, "method": "GET", "path": "/health", "status": 200, "duration_ms": 5}
+api-1  | INFO:     127.0.0.1:35200 - "GET /health HTTP/1.1" 200 OK
+api-1  | {"request_id": "5e791cc6", "user_id": null, "tenant_id": null, "method": "GET", "path": "/health", "status": 503, "duration_ms": 3360}
+api-1  | INFO:     172.18.0.1:46582 - "GET /health HTTP/1.1" 503 Service Unavailable
+api-1  | {"request_id": "11679217", "user_id": null, "tenant_id": null, "method": "GET", "path": "/health", "status": 503, "duration_ms": 3334}
+api-1  | INFO:     127.0.0.1:47386 - "GET /health HTTP/1.1" 503 Service Unavailable
+api-1  | {"request_id": "3720122a", "user_id": null, "tenant_id": null, "method": "GET", "path": "/health", "status": 200, "duration_ms": 58}
+api-1  | INFO:     127.0.0.1:41338 - "GET /health HTTP/1.1" 200 OK
+api-1  | {"request_id": "1d28391c", "user_id": null, "tenant_id": null, "method": "GET", "path": "/health", "status": 200, "duration_ms": 5}
+api-1  | INFO:     172.18.0.1:33952 - "GET /health HTTP/1.1" 200 OK
+api-1  | {"request_id": "d9be7f4d", "user_id": null, "tenant_id": null, "method": "GET", "path": "/health", "status": 200, "duration_ms": 5}
+api-1  | INFO:     127.0.0.1:45304 - "GET /health HTTP/1.1" 200 OK
+api-1  | {"request_id": "569377a0", "user_id": null, "tenant_id": null, "method": "GET", "path": "/health", "status": 200, "duration_ms": 5}
+api-1  | INFO:     127.0.0.1:54626 - "GET /health HTTP/1.1" 200 OK
