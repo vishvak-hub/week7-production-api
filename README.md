@@ -29,6 +29,5 @@
 ## Not done
 Task 4 (AWS) was not attempted because AWS access was not provided.
 
-- Image size: single-stage SINGLE -> multi-stage MULTI (multi-stage drops build tools and pip cache, and uses python:3.11-slim)
 
 - Image size: single-stage 1.87 GB -> multi-stage 361 MB (about 5x smaller). The final image keeps only the runtime on python:3.11-slim, with no build tools or pip cache.
