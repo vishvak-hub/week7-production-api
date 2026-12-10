@@ -28,3 +28,5 @@
 
 ## Not done
 Task 4 (AWS) was not attempted because AWS access was not provided.
+
+- Image size: single-stage SINGLE -> multi-stage MULTI (multi-stage drops build tools and pip cache, and uses python:3.11-slim)
