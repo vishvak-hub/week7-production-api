@@ -13,3 +13,8 @@ week7-production-api-db-1       postgres:16-alpine     "docker-entrypoint.s???" 
 week7-production-api-qdrant-1   qdrant/qdrant:latest   "./entrypoint.sh"        qdrant    About a minute ago   Up 59 seconds                 6333-6334/tcp
 week7-production-api-redis-1    redis:7-alpine         "docker-entrypoint.s???"   redis     About a minute ago   Up 58 seconds (healthy)       6379/tcp
 week7-production-api-worker-1   week7-api:latest       "celery -A app.celer???"   worker    About a minute ago   Up 52 seconds                 8000/tcp
+--- images ---
+IMAGE              ID             DISK USAGE   CONTENT SIZE   EXTRA
+week7-api:latest   085455633853        361MB         83.2MB   U    
+week7-api:multi    085455633853        361MB         83.2MB   U    
+week7-api:single   eb44ee87436e       1.87GB          486MB        
